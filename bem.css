@@ -1,0 +1,38 @@
+
+   header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 99px;
+    padding: 0 16px;
+    background-color: blueviolet;
+}
+nav{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 1px 0;
+}
+nav:hover{
+    background-color: blueviolet; 
+}
+div{
+    border-color: orange;
+}
+.arfif{
+    margin: 0 60px;
+    background-color: black;
+    color: aliceblue;
+    border: solid white;
+    border-radius: 300px;
+}
+.arfif:hover{
+    background-color: orange;
+}
+h1{
+    text-align: center;
+}
+.menu{
+    margin-right: 50px;
+}
+

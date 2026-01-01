@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin : 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    font-family: "Roboto","Arial",sans-serif;
+}
+.logo{
+    width: 80px;
+    height: 90px;
+ 
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 99px;
+    padding: 0 16px;
+    background-color: blueviolet;
+}
+.left-section{
+    display: flex;
+    align-items: center;
+    cursor: grab;
+}
+.menu-area{
+    height: calc(100vh - 56px);
+    display: flex;
+    background-color:  #f9f9f9;
+}
+aside{
+    height: 100%;
+    width: 270px;
+    overflow-y: auto;
+    border: solid 10px ;
+    background-color: white;
+}
+nav{
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    margin: 10px 0;
+}
+.nav-link{
+    text-decoration: none;
+    color:#030303;
+    display: flex;
+    align-items: center;
+    padding: 10px 1px;
+}
+nav:hover{
+    background-color: blueviolet; 
+}
+.nav-link span{
+    margin-left: 10px;
+    font-size: 1.4em;
+    line-height: 2em;
+    color: #030303;
+}
+.photo{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo img{
+    width: 45%;
+    transition: 0.3s;
+}
+
+.photo img:hover{
+    transform: scale(1.05);
+}
+ 
